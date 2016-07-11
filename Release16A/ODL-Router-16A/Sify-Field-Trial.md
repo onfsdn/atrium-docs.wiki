@@ -18,22 +18,22 @@ Phase I:
 ![topology_1](https://github.com/onfsdn/atrium-docs/blob/master/16A/ODL/pics/sify_field_trail_topo.png)
 
 #### Deployment Overview
-Each Tier-1 POP has 1 internet gateway router and 1 route reflector providing internet connectivity to several internet provider edge routers connected on a MPLS backbone
+* Each Tier-1 POP has 1 internet gateway router and 1 route reflector providing internet connectivity to several internet provider edge routers connected on a MPLS backbone
 
-Each Internet Gateway has to peer with
+* Each Internet Gateway has to peer with
 Upto 20 transit peers using eBGP
 
 1 route reflector using iBGP
 
 2 MPLS neighbors using LDP
 
-Full internet feed and default route (IPv4 + IPv6) is received from transit partners
+* Full internet feed and default route (IPv4 + IPv6) is received from transit partners
 
-Internet routes are reflected to all Internet edge routers through Route Reflectors
+* Internet routes are reflected to all Internet edge routers through Route Reflectors
 
-Route reflectors handle control plane traffic only. Best path routing decision is done by RR using traditional BGP algorithm
+* Route reflectors handle control plane traffic only. Best path routing decision is done by RR using traditional BGP algorithm
 
-The Internet Gateway and Provider Edge has to hold full RIB and FIB
+* The Internet Gateway and Provider Edge has to hold full RIB and FIB
 
 #### Functional Requirement
 
