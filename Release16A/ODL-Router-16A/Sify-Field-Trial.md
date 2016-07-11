@@ -58,7 +58,7 @@ each transit peer (Phase 1 requirement)
 
 * The gateway must also be able to handle conditions where a few transit peers might be advertising up-to 450K routes (Phase 1 requirement)
 
-* The control plane must have the ability to process up-to 300 LDP tags ( Phase 2 requirement )
+* The control plane must have the ability to process up-to 300 LDP tags (Phase 2 requirement)
 
 Scale Requirement
 
