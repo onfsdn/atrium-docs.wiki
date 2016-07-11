@@ -35,36 +35,37 @@ Route reflectors handle control plane traffic only. Best path routing decision i
 
 The Internet Gateway and Provider Edge has to hold full RIB and FIB
 
-#### Functional
+#### Functional Requirement
 
-Support for IPv4 and IPv6 routes
+* Support for IPv4 and IPv6 routes
 
-i-BGP and e-BGP
+* i-BGP and e-BGP
 
-support GTSM and MD5 authentication
+* support GTSM and MD5 authentication
 
-BGP route policies / route filtering BGP flow spec (optional)
+* BGP route policies / route filtering BGP flow spec (optional)
 
-Route dampening (optional)
+* Route dampening (optional)
 
-Support for 4 Byte ASN
+* Support for 4 Byte ASN
 
-Support for LDP processing (Phase 2 requirement)
+* Support for LDP processing (Phase 2 requirement)
 
-#### Scale
+#### Scale Requirement
 
-Handle control plane traffic for peering with 20 routers each of which advertise 30K routes on an average from
+* Handle control plane traffic for peering with 20 routers each of which advertise 30K routes on an average from
 each transit peer (Phase 1 requirement)
 
-The gateway must also be able to handle conditions where a few transit peers might be advertising up-to 450K routes (Phase 1 requirement)
+* The gateway must also be able to handle conditions where a few transit peers might be advertising up-to 450K routes (Phase 1 requirement)
 
-The control plane must have the ability to process up-to 300 LDP tags ( Phase 2 requirement )
+* The control plane must have the ability to process up-to 300 LDP tags ( Phase 2 requirement )
 
-#### Scale Requirement:
-Scale Requirement
- 	RIB	FIB
-IPv4 IP Routes	600k	600k
-IPv6 IP Routes	30k	30k
+|Scale Requirement|
+|-----------------|
+| 	 |RIB	| FIB |
+|----|----|-----|
+| IPv4 IP Routes |	600k	| 600k |
+| IPv6 IP Routes | 30k	| 30k |
 
 ##### Field Trial Participation Requirement
 Ensure that your switch supports flow objectives driver for the ONOS/ODL controllers. If your product does not support flow objectives driver, plan to develop and contribute to the controller/Atrium distribution
