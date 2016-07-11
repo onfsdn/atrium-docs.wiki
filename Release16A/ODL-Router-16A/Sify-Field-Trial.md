@@ -10,6 +10,8 @@ Who can participate: Vendors who have products / solutions (switches, controller
 #### Deployment Topology
 Phase I:
 
+![topology_1](https://github.com/onfsdn/atrium-docs/blob/master/16A/ODL/pics/sify_field_trail_topo.png)
+
 #### Deployment Overview
 Each Tier-1 POP has 1 internet gateway router and 1 route reflector providing internet connectivity to several internet provider edge routers connected on a MPLS backbone
 Each Internet Gateway has to peer with
