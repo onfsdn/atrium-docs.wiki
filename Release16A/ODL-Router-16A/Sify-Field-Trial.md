@@ -60,8 +60,10 @@ each transit peer (Phase 1 requirement)
 
 * The control plane must have the ability to process up-to 300 LDP tags ( Phase 2 requirement )
 
-|Scale Requirement|
+Scale Requirement
+
 |Protocol|RIB	| FIB |
+|--------|----|-----|
 | IPv4 IP Routes|600k|600k|
 | IPv6 IP Routes|30k|30k|
 
