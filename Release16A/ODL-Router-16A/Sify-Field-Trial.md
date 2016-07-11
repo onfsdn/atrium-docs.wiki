@@ -62,10 +62,9 @@ each transit peer (Phase 1 requirement)
 
 |Scale Requirement|
 |-----------------|
-| 	 |RIB	| FIB |
-|----|----|-----|
-| IPv4 IP Routes |	600k	| 600k |
-| IPv6 IP Routes | 30k	| 30k |
+||RIB	| FIB |
+| IPv4 IP Routes|600k|600k|
+| IPv6 IP Routes|30k|30k|
 
 ##### Field Trial Participation Requirement
 Ensure that your switch supports flow objectives driver for the ONOS/ODL controllers. If your product does not support flow objectives driver, plan to develop and contribute to the controller/Atrium distribution
