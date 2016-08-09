@@ -70,8 +70,8 @@ Scale Requirement
 
 #### Sify Field Trial Test Plan 
 
-| No | Test-Title | Methodology | Phase | Result [PASS/FAIL]  | Remark    |
-|:---|:-----------|:------------|:------|:--------------------|:----------|
+| No | Test-Title | Methodology | Phase | Result [PASS/FAIL]  | Remark |
+|:---|:---|:---|:--|:--|:--|
 |**Functional** |
 | 1 | Support for  IPv4 | Configure and connect the network controller (ODL/ONOS) and Quagga,with DUT. Initiate the emulated router with IPv4 address. Verify,if the BGP connection comes up between emulated router and Control Plane Quagga instance.                                                                                                                                                                                                                                                                               | 1     |                     | MANDATORY |
 | 2 | Support for IPv6 | Configure and connect the network controller (ODL/ONOS) and Quagga,with DUT. Initiate the emulated router with IPv6 address. Verify,if the BGP connection comes up between emulated router and Control Plane Quagga instance.                                                                                                                                                                                                                                                                               | 1     |                     | MANDATORY |
