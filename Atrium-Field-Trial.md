@@ -1,6 +1,6 @@
-### Sify Field Trial
+### Atrium Field Trial
 
-#### Customer: SIFY Field trial
+#### Customer: SIFY
 
 start – October 2016 Deployment
 
@@ -25,7 +25,7 @@ Upto 20 transit peers using eBGP
 
   * 1 route reflector using iBGP
 
-  * 2 MPLS neighbors using LDP
+  * 1 MPLS neighbors using LDP
 
 * Full internet feed and default route (IPv4 + IPv6) is received from transit partners
 
