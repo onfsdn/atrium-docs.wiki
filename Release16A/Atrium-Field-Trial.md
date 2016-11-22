@@ -95,7 +95,7 @@ Scale Requirement
 | 18 | Customer traffic from PEs use the correct internet peers to connect to the internet | Establish topology as per the deployment topology. Send IPv4,routes from all emulated router with 2k routes per 5 seconds. Verify,that all the routes are learnt by Provider Edge router. When trying to,ping from PE on one of the routes learned from any AS, verify if the,packet follows correct path.| 1 | | MANDATORY |
 | 19 | Traffic rerouting when peering routers fail | Establish topology as per the deployment topology. Add routes as,per methodology in test-case 3. Stop few emulated routers. Verify that,all the traffic is rerouted using available peering routers. | 1 | | MANDATORY |
 
-##### Field Trial Participation Requirement
+#### Field Trial Participation Requirement
 Ensure that your switch supports flow objectives driver for the ONOS/ODL controllers. If your product does not support flow objectives driver, plan to develop and contribute to the controller/Atrium distribution
 Send your products for Phase 1 and Phase 2 validation in the lab environment (All the field trial requirements are currently validated at CNLabs, Bangalore)
 
