@@ -2,9 +2,9 @@
 
 #### Customer: SIFY
 
-start – January 2017 Deployment
+Start – January 2017 Deployment
 
-location: SIFY, India
+Location: SIFY, India
 
 Duration of the field trial: 6 months
 
