@@ -13,7 +13,6 @@ What will be validated: Functional and scale requirements for the Open Flow base
 Who can participate: Vendors who have products/solutions (switches, controllers that meet core field trial requirements) Field trial requirements will be validated based on a published acceptance test plan
 
 #### Deployment Topology
-Phase I:
 
 ![topology_1](https://github.com/onfsdn/atrium-docs/blob/master/16A/ODL/pics/Atrium-Field-Trial-Diagram.png)
 
@@ -70,7 +69,7 @@ Scale Requirement
 
 #### Atrium Field Trial Test Plan 
 
-| No | Test-Title | Methodology | Phase | Result [PASS/FAIL]  | Remark |
+| **No** | **Test-Title** | **Methodology** | **Phase** | **Result [PASS/FAIL]**  | **Remark** |
 |:---|:---|:---|:--|:--|:--|
 |**Functional** |
 | 1 | Support for  IPv4 | Configure and connect the network controller (ODL/ONOS) and Quagga,with DUT. Initiate the emulated router with IPv4 address. Verify,if the BGP connection comes up between emulated router and Control Plane Quagga instance. | 1 | | MANDATORY |
