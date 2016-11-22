@@ -2,7 +2,7 @@
 
 #### Customer: SIFY
 
-Start – January 2017 Deployment
+Start: January 2017 Deployment
 
 Location: SIFY, India
 
