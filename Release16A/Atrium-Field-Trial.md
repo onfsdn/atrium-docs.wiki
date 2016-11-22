@@ -96,13 +96,13 @@ Scale Requirement
 | 19 | Traffic rerouting when peering routers fail | Establish topology as per the deployment topology. Add routes as,per methodology in test-case 3. Stop few emulated routers. Verify that,all the traffic is rerouted using available peering routers. | 1 | | MANDATORY |
 
 #### Field Trial Participation Requirement
-Ensure that your switch supports flow objectives driver for the ONOS/ODL controllers. If your product does not support flow objectives driver, plan to develop and contribute to the controller/Atrium distribution
-Send your products for Phase 1 and Phase 2 validation in the lab environment (All the field trial requirements are currently validated at CNLabs, Bangalore)
+Ensure that your switch supports flow objectives driver for the ONOS/ODL controllers. If your product does not support flow objectives driver, plan to develop and contribute to the controller/Atrium distribution.
+Send your products for Phase 1 and Phase 2 validation in the lab environment (All the field trial requirements are currently validated at CNLabs, Bangalore).
 
 
 Each phase will have a test report summary and findings will be presented in the Atrium project meetings
-Participate in the Atrium discussions; contribute to development / bug fixes / enhancement of the code
-If you have an open source solution that supports control planes other than ONOS/ODL with Quagga that you would like to make part of the field trial, present your inputs in the Atrium discussion forum for inclusion on the roadmap
+Participate in the Atrium discussions; contribute to development / bug fixes / enhancement of the code.
+If you have an open source solution that supports control planes other than ONOS/ODL with Quagga that you would like to make part of the field trial, present your inputs in the Atrium discussion forum for inclusion on the roadmap.
 
 
 Website/bugs/project status: https://github.com/onfsdn/atrium-docs/wiki
