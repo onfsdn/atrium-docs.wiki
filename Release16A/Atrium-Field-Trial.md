@@ -10,7 +10,7 @@ Duration of the field trial: 6 months
 
 What will be validated: Functional and scale requirements for the Open Flow based internet gateway at the Tier-1 POP
 
-Who can participate: Vendors who have products / solutions (switches, controllers that meet core field trial requirements) Field trial requirements will be validated based on a published acceptance test plan
+Who can participate: Vendors who have products/solutions (switches, controllers that meet core field trial requirements) Field trial requirements will be validated based on a published acceptance test plan
 
 #### Deployment Topology
 Phase I:
