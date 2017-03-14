@@ -6,8 +6,8 @@
  BGP speaking router, and a data-center leaf-spine fabric. The goal was to eventually put 
  these together to create a distributed router, where the leaf-spine fabric is projected as 
  a single router to the outside world.
- All of these goals have been achieved by members of this team as part of the larger CORD 
- project (see Trellis fabric in CORD - https://wiki.opencord.org/display/CORD/Underlay+Fabric).
+ All of these goals have been achieved by members of this team as part of the larger CORD project
+ (see Trellis fabric in CORD - https://wiki.opencord.org/display/CORD/Underlay+Fabric).
 
  The links to the VM images in the Downloads section below will be active for the rest of 2017, after which they will be 
  removed.
